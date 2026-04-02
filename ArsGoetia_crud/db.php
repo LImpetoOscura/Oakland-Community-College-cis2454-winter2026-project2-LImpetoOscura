@@ -2,7 +2,7 @@
 $host = "localhost";
 $user = "root";
 $password = "";
-$dbname = "ArsGoetia_db";
+$dbname = "goetia_db";
 
 $conn = new mysqli($host, $user, $password, $dbname);
 
